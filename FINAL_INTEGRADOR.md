@@ -3,12 +3,12 @@
 ## Los Juegos del Hambre: Sistema de administración de Panem
 
 **Carrera:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
+\_\_\_\_\_\_\_\TECNICATURA EN PROGRAMACIÓN_\_\_\_\_\_\
 **Asignatura:** Estructuras de Datos\
 **Estudiante:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
+\_\_\_\_\_\_NICOLAS MAO_\_\_\_\_\_\_\_\_\
 **Fecha:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+\_\_\_\_\_\_\_\_\_\16/12/2026\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 -   **Modalidad:** Individual.
 -   **Lenguaje:** Python 3.
