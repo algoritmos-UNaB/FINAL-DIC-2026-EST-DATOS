@@ -2,13 +2,10 @@
 
 ## Los Juegos del Hambre: Sistema de administración de Panem
 
-**Carrera:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
+**Carrera:** Tecnicatura en Programación    
 **Asignatura:** Estructuras de Datos\
-**Estudiante:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
-**Fecha:**
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+**Estudiante:** Fabricio Tiziano Fazio
+**Fecha:** 16/12/2026
 
 -   **Modalidad:** Individual.
 -   **Lenguaje:** Python 3.
