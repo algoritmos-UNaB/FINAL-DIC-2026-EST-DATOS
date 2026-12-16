@@ -72,4 +72,30 @@ class ListaDistritos:
     return mayor
 
 
-      
+if __name__ == "__menu__":
+  lista = ListaDistritos()
+  #insertar distritos 
+  lista.insertar_final(Distrito(1, "Ricos", "Riquezas", 120000, 150))
+  lista.insertar_final(Distrito(2, "Produccion", "Productos y armas", 180000, 144))
+  lista.insertar_final(Distrito(4, "Minas", "Carbon", 8000, 160)
+
+  #Mostrar todos
+  print("--- Distritos registrados ---")
+  lista.mostrar()
+
+  #Buscar
+  print("\n--- Buscar distrito 4---")
+  print(lista.buscar(4))
+
+  print("\n---Buscar distrito inexistente (99) ---")
+  print(lista.buscar(99))
+
+  #Mayor cantidad de habitantes 
+  print("\n---- Distrito con más habitantes ---")
+  print(lista.mayor_habitantes(()
+
+  #Eliminar
+  print("\n--- Eliminar distrito 2----")
+  print("Eliminado?:", lista.eliminar(2))
+  lista.mostrar()
+  
