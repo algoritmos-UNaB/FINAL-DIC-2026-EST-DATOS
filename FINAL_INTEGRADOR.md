@@ -1,4 +1,4 @@
-# FINAL INTEGRADOR -- ESTRUCTURAS DE DATOS
+# FINAL INTEGRADOR -- ESTRUCTURAS DE DATOS,
 
 ## Los Juegos del Hambre: Sistema de administración de Panem
 
