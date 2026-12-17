@@ -1,0 +1,5 @@
+1;1;2;Tributo_Distrito_2;18
+2;2;4;Tributo_Distrito_4;21
+3;3;11;Tributo_Distrito_11;16
+4;4;12;Tributo_Distrito_12;23
+5;5;7;Tributo_Distrito_7;19
