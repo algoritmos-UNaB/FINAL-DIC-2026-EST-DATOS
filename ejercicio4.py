@@ -8,9 +8,9 @@ class Solicitud:
 
   def __str__(self):
     return (f"Solicitud #{self.numero} | Tributo: {self.tributo} | "
-            f"{self.tipo_suministro} (x{self-cantidad}) | Estado: {self.estado}")
+            f"{self.tipo_suministro} (x{self.cantidad}) | Estado: {self.estado}")
 
-class nodo:
+class Nodo:
   def __init__ (self, solicitud):
     self.dato = solicitud
     self.siguiente = None
@@ -43,12 +43,12 @@ class ColaSolicitudes:
     self.frente = self.frente.siguiente
     #Si se elimino el ultimo elemnto final tambien pasa a None
     if self.frente is None:
-      self.final
+      self.final = None
     return solicitud
 
 #punto c: consultar la proxima solicitud sin eliminarla
-  def ver_fremte(self):
-    if self.esta_vacia()
+  def ver_frente(self):
+    if self.esta_vacia():
       print("La cola esta vacia.")
       return None
     return self.frente.dato
@@ -70,7 +70,7 @@ class ColaSolicitudes:
     while actual is not None:
       if actual.dato.tributo.lower() == tributo.lower():
         contador += 1
-      actual = acutal.siguiente
+      actual = actual.siguiente
     return contador
 
 
