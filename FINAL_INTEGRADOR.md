@@ -2,12 +2,12 @@
 
 ## Los Juegos del Hambre: Sistema de administración de Panem
 
-**Carrera:**
+**Carrera:** Tecnicatura en Programacion
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 **Asignatura:** Estructuras de Datos\
-**Estudiante:**
+**Estudiante:** Lautaro Espinosa
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
-**Fecha:**
+**Fecha:** 16/12/2026
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 -   **Modalidad:** Individual.

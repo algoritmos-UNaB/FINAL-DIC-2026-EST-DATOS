@@ -1,0 +1,7 @@
+1;1;2;Cato;18
+2;2;4;Tributo_D4;21
+3;3;11;Tributo_D11;16
+4;4;12;Tributo_D12;23
+5;5;7;Tributo_D7;19
+74;74;12;Katniss;25
+75;75;12;Peeta;14
