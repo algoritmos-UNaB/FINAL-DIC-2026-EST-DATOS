@@ -37,6 +37,13 @@ class PilaPruebas:
 #punto c consultar proxima prueba sin quitarla
   def ver_tope(self):
     if self.esta_vacia()
+      print("La pila está vacia.")
+      return None
+    return self.tope.dato
+
+ #punto d mostrar todas sin perder datos ni alterar el orden origianl
+  def mostrar(self):
+    if self.esta_vacia():
       print("No hay pruebas pendientes.")
       return
 
@@ -50,6 +57,28 @@ class PilaPruebas:
     #restauramos la pila original
     while not aux.esta_vacia():
       self.apilar(aux.desapilar())
+
+#punto e. contar cuantas pruebas superan un nivel de dificultad dado
+  def contar_mayor_dificultad(self, nivel):
+    if self.esta_vacia():
+      return 0
+
+    aux = PilaPruebas()
+    contador = 0
+
+    while not self.esta_vacia(): 
+      prueba = self.desapilar()
+      if prueba.dificultad > nivel:
+        contador += 1
+      aux.apilar(prueba)
+
+  #restauramos pila original
+    while not aux.esta_vacia():
+      self.apilar(aux.desapilar())
+
+    return contador
+
+
       
 
   
