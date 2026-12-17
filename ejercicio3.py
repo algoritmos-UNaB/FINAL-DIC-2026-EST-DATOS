@@ -2,6 +2,7 @@ class Prueba:
   def __init__(self, codigo, descripcion, dificultad, puntaje_max):
     self.codigo = codigo
     self.descripcion = descripcion
+    self.dificultad = dificultad
     self.puntaje_max = puntaje_max
 
   def __str__(self):
@@ -31,12 +32,13 @@ class PilaPruebas:
     if self.esta_vacia():
       print("La pila esta vaciía. No hay pruebas para desapílar.")
       return None
-    prueba = self.tope.siguiente
+    prueba = self.tope.dato
+    self.tope = self.tope.siguiente
     return prueba
 
 #punto c consultar proxima prueba sin quitarla
   def ver_tope(self):
-    if self.esta_vacia()
+    if self.esta_vacia():
       print("La pila está vacia.")
       return None
     return self.tope.dato
@@ -78,6 +80,31 @@ class PilaPruebas:
 
     return contador
 
+
+if __name__ == "__main__":
+  pila = PilaPruebas()
+
+  #punto a
+  pila.apilar(Prueba("P01", "Tiro con arco", 3, 100))
+  pila.apilar(Prueba("P02", "Combate cuerpo a cuerpo", 4, 100))
+  pila.apilar(Prueba("P03", "Combate de espadas", 2, 80))
+  pila.apilar(Prueba("P04", "Primeros Auxilios", 5, 100))
+
+  print("--- Pruebas pendientes (punto d) ---")
+  pila.mostrar()
+  
+  print("\n-- Proxima prueba sin quitar (punto c) ---")
+  print(pila.ver_tope())
+                     
+  print("\n--- Pruebas con dificultad > 3 (punto 3) ---")
+  print(pila.contar_mayor_dificultad(3))
+
+  print("\n--- Desapilando la proxima prueba (punto b) ---")
+  print("realizando: ", pila.desapilar())
+
+  print("\n--- Pila luego de desapilar ----")
+  pila.mostrar()
+  
 
       
 
